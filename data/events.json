@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-01T09:17:16.460436+00:00",
+    "published_at": "2026-12-02T15:58:28.206461+00:00",
     "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "signal_type": "developer_velocity",
-    "importance_score": 485325,
+    "importance_score": 486961,
     "theme_tags": [
       "open-source",
       "ai",
@@ -22,10 +22,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-01T09:17:16.460471+00:00",
+    "published_at": "2026-12-02T15:58:28.206496+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 395487,
+    "importance_score": 395565,
     "theme_tags": [
       "open-source",
       "ai",
@@ -38,10 +38,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-01T09:17:16.460486+00:00",
+    "published_at": "2026-12-02T15:58:28.206508+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 331150,
+    "importance_score": 331152,
     "theme_tags": [
       "open-source",
       "ai",
@@ -56,10 +56,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-01T09:17:16.460496+00:00",
+    "published_at": "2026-12-02T15:58:28.206514+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 267388,
+    "importance_score": 267713,
     "theme_tags": [
       "open-source",
       "ai",
@@ -74,10 +74,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-01T09:17:16.460502+00:00",
+    "published_at": "2026-12-02T15:58:28.206520+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 214035,
+    "importance_score": 215057,
     "theme_tags": [
       "open-source",
       "ai",
@@ -86,6 +86,41 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": [
+      "copilots",
+      "open-source"
+    ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published_at": "Tue, 01 Dec 2026 16:30:00 GMT",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -138,49 +173,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "published_at": "Tue, 24 Nov 2026 13:00:00 GMT",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": [
-      "reasoning",
-      "open-source"
-    ]
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Searching for distant planets with Astra",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "published_at": "Tue, 24 Nov 2026 11:00:00 GMT",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-01T09:17:17.091644+00:00",
-    "summary": "Trending model with 158752466 downloads.",
+    "published_at": "2026-12-02T15:58:28.757414+00:00",
+    "summary": "Trending model with 157593014 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 158752466,
+    "importance_score": 157593014,
     "theme_tags": [
       "models",
       "open-source",
@@ -193,10 +193,10 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-01T09:17:17.091670+00:00",
-    "summary": "Trending model with 107264954 downloads.",
+    "published_at": "2026-12-02T15:58:28.757439+00:00",
+    "summary": "Trending model with 106598553 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 107264954,
+    "importance_score": 106598553,
     "theme_tags": [
       "models",
       "open-source",
@@ -209,10 +209,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-01T09:17:17.091678+00:00",
-    "summary": "Trending model with 76555612 downloads.",
+    "published_at": "2026-12-02T15:58:28.757445+00:00",
+    "summary": "Trending model with 80600215 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 76555612,
+    "importance_score": 80600215,
     "theme_tags": [
       "models",
       "open-source",
@@ -225,10 +225,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-01T09:17:17.091684+00:00",
-    "summary": "Trending model with 52221388 downloads.",
+    "published_at": "2026-12-02T15:58:28.757451+00:00",
+    "summary": "Trending model with 51953043 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 52221388,
+    "importance_score": 51953043,
     "theme_tags": [
       "models",
       "open-source",
@@ -243,10 +243,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-01T09:17:17.091693+00:00",
-    "summary": "Trending model with 42048217 downloads.",
+    "published_at": "2026-12-02T15:58:28.757457+00:00",
+    "summary": "Trending model with 41868153 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 42048217,
+    "importance_score": 41868153,
     "theme_tags": [
       "models",
       "open-source",
