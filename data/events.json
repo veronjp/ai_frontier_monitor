@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-03T20:26:38.506323+00:00",
-    "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "published_at": "2026-12-05T02:18:53.731618+00:00",
+    "summary": "Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.",
     "signal_type": "developer_velocity",
-    "importance_score": 488399,
+    "importance_score": 489642,
     "theme_tags": [
       "open-source",
       "ai",
@@ -22,10 +22,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-03T20:26:38.506358+00:00",
+    "published_at": "2026-12-05T02:18:53.731651+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 395623,
+    "importance_score": 395652,
     "theme_tags": [
       "open-source",
       "ai",
@@ -38,10 +38,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-03T20:26:38.506375+00:00",
+    "published_at": "2026-12-05T02:18:53.731665+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 332171,
+    "importance_score": 332864,
     "theme_tags": [
       "open-source",
       "ai",
@@ -56,10 +56,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-03T20:26:38.506384+00:00",
+    "published_at": "2026-12-05T02:18:53.731675+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 268050,
+    "importance_score": 268381,
     "theme_tags": [
       "open-source",
       "ai",
@@ -74,10 +74,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-03T20:26:38.506410+00:00",
+    "published_at": "2026-12-05T02:18:53.731682+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 216149,
+    "importance_score": 216890,
     "theme_tags": [
       "open-source",
       "ai",
@@ -86,6 +86,38 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -138,49 +170,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "The demand for frontier intelligence",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": [
-      "reasoning",
-      "open-source"
-    ]
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-03T20:26:39.358207+00:00",
-    "summary": "Trending model with 156551592 downloads.",
+    "published_at": "2026-12-05T02:18:54.338418+00:00",
+    "summary": "Trending model with 157894942 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 156551592,
+    "importance_score": 157894942,
     "theme_tags": [
       "models",
       "open-source",
@@ -193,10 +190,10 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-03T20:26:39.358234+00:00",
-    "summary": "Trending model with 106335267 downloads.",
+    "published_at": "2026-12-05T02:18:54.338442+00:00",
+    "summary": "Trending model with 107311062 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 106335267,
+    "importance_score": 107311062,
     "theme_tags": [
       "models",
       "open-source",
@@ -209,10 +206,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-03T20:26:39.358244+00:00",
-    "summary": "Trending model with 84461173 downloads.",
+    "published_at": "2026-12-05T02:18:54.338451+00:00",
+    "summary": "Trending model with 90347404 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 84461173,
+    "importance_score": 90347404,
     "theme_tags": [
       "models",
       "open-source",
@@ -225,10 +222,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-03T20:26:39.358252+00:00",
-    "summary": "Trending model with 51689216 downloads.",
+    "published_at": "2026-12-05T02:18:54.338458+00:00",
+    "summary": "Trending model with 52366851 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 51689216,
+    "importance_score": 52366851,
     "theme_tags": [
       "models",
       "open-source",
@@ -243,10 +240,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-03T20:26:39.358262+00:00",
-    "summary": "Trending model with 41698530 downloads.",
+    "published_at": "2026-12-05T02:18:54.338466+00:00",
+    "summary": "Trending model with 42020885 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 41698530,
+    "importance_score": 42020885,
     "theme_tags": [
       "models",
       "open-source",
