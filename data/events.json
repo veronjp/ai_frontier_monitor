@@ -4,28 +4,26 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-05T02:18:53.731618+00:00",
-    "summary": "Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.",
+    "published_at": "2026-12-06T01:31:30.468258+00:00",
+    "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "signal_type": "developer_velocity",
-    "importance_score": 489642,
+    "importance_score": 490545,
     "theme_tags": [
       "open-source",
       "ai",
       "developer"
     ],
-    "narratives": [
-      "agents"
-    ]
+    "narratives": []
   },
   {
     "source": "GitHub",
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-05T02:18:53.731651+00:00",
+    "published_at": "2026-12-06T01:31:30.468294+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 395652,
+    "importance_score": 395702,
     "theme_tags": [
       "open-source",
       "ai",
@@ -38,10 +36,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-05T02:18:53.731665+00:00",
+    "published_at": "2026-12-06T01:31:30.468308+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 332864,
+    "importance_score": 333351,
     "theme_tags": [
       "open-source",
       "ai",
@@ -56,10 +54,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-05T02:18:53.731675+00:00",
+    "published_at": "2026-12-06T01:31:30.468318+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 268381,
+    "importance_score": 268567,
     "theme_tags": [
       "open-source",
       "ai",
@@ -74,10 +72,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-05T02:18:53.731682+00:00",
+    "published_at": "2026-12-06T01:31:30.468325+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 216890,
+    "importance_score": 217254,
     "theme_tags": [
       "open-source",
       "ai",
@@ -86,6 +84,22 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -154,30 +168,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "url": "https://openai.com/business/customer-stories/pillsbury",
-    "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
-    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-05T02:18:54.338418+00:00",
-    "summary": "Trending model with 157894942 downloads.",
+    "published_at": "2026-12-06T01:31:31.175263+00:00",
+    "summary": "Trending model with 153944501 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 157894942,
+    "importance_score": 153944501,
     "theme_tags": [
       "models",
       "open-source",
@@ -190,10 +188,10 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-05T02:18:54.338442+00:00",
-    "summary": "Trending model with 107311062 downloads.",
+    "published_at": "2026-12-06T01:31:31.175293+00:00",
+    "summary": "Trending model with 105551755 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 107311062,
+    "importance_score": 105551755,
     "theme_tags": [
       "models",
       "open-source",
@@ -206,10 +204,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-05T02:18:54.338451+00:00",
-    "summary": "Trending model with 90347404 downloads.",
+    "published_at": "2026-12-06T01:31:31.175302+00:00",
+    "summary": "Trending model with 91920494 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 90347404,
+    "importance_score": 91920494,
     "theme_tags": [
       "models",
       "open-source",
@@ -222,10 +220,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-05T02:18:54.338458+00:00",
-    "summary": "Trending model with 52366851 downloads.",
+    "published_at": "2026-12-06T01:31:31.175310+00:00",
+    "summary": "Trending model with 51201717 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 52366851,
+    "importance_score": 51201717,
     "theme_tags": [
       "models",
       "open-source",
@@ -240,10 +238,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-05T02:18:54.338466+00:00",
-    "summary": "Trending model with 42020885 downloads.",
+    "published_at": "2026-12-06T01:31:31.175319+00:00",
+    "summary": "Trending model with 41027160 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 42020885,
+    "importance_score": 41027160,
     "theme_tags": [
       "models",
       "open-source",
