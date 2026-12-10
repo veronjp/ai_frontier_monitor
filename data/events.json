@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-09T04:35:50.663449+00:00",
+    "published_at": "2026-12-10T08:44:06.664261+00:00",
     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "signal_type": "developer_velocity",
-    "importance_score": 493864,
+    "importance_score": 495116,
     "theme_tags": [
       "open-source",
       "ai",
@@ -20,10 +20,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-09T04:35:50.663484+00:00",
+    "published_at": "2026-12-10T08:44:06.664292+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 395881,
+    "importance_score": 395947,
     "theme_tags": [
       "open-source",
       "ai",
@@ -36,10 +36,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-09T04:35:50.663497+00:00",
+    "published_at": "2026-12-10T08:44:06.664308+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 335102,
+    "importance_score": 335698,
     "theme_tags": [
       "open-source",
       "ai",
@@ -54,10 +54,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-09T04:35:50.663505+00:00",
+    "published_at": "2026-12-10T08:44:06.664322+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 269411,
+    "importance_score": 269798,
     "theme_tags": [
       "open-source",
       "ai",
@@ -72,10 +72,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-09T04:35:50.663512+00:00",
+    "published_at": "2026-12-10T08:44:06.664331+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 218445,
+    "importance_score": 218796,
     "theme_tags": [
       "open-source",
       "ai",
@@ -84,6 +84,56 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": [
+      "agents"
+    ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -120,78 +170,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "published_at": "Tue, 08 Dec 2026 05:00:00 GMT",
-    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
-    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Expanding AI access for California’s public servants",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
-    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-09T04:35:51.261479+00:00",
-    "summary": "Trending model with 151613019 downloads.",
+    "published_at": "2026-12-10T08:44:07.484145+00:00",
+    "summary": "Trending model with 150478232 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 151613019,
-    "theme_tags": [
-      "models",
-      "open-source",
-      "ml"
-    ],
-    "narratives": []
-  },
-  {
-    "source": "HuggingFace",
-    "category": "model_ecosystem",
-    "title": "argmaxinc/whisperkit-coreml",
-    "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-09T04:35:51.261505+00:00",
-    "summary": "Trending model with 104473575 downloads.",
-    "signal_type": "model_capability",
-    "importance_score": 104473575,
+    "importance_score": 150478232,
     "theme_tags": [
       "models",
       "open-source",
@@ -204,10 +190,26 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-09T04:35:51.261513+00:00",
-    "summary": "Trending model with 103075739 downloads.",
+    "published_at": "2026-12-10T08:44:07.484163+00:00",
+    "summary": "Trending model with 106869788 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 103075739,
+    "importance_score": 106869788,
+    "theme_tags": [
+      "models",
+      "open-source",
+      "ml"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "HuggingFace",
+    "category": "model_ecosystem",
+    "title": "argmaxinc/whisperkit-coreml",
+    "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
+    "published_at": "2026-12-10T08:44:07.484172+00:00",
+    "summary": "Trending model with 104331280 downloads.",
+    "signal_type": "model_capability",
+    "importance_score": 104331280,
     "theme_tags": [
       "models",
       "open-source",
@@ -220,10 +222,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-09T04:35:51.261519+00:00",
-    "summary": "Trending model with 50504474 downloads.",
+    "published_at": "2026-12-10T08:44:07.484180+00:00",
+    "summary": "Trending model with 50318700 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 50504474,
+    "importance_score": 50318700,
     "theme_tags": [
       "models",
       "open-source",
@@ -238,10 +240,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-09T04:35:51.261526+00:00",
-    "summary": "Trending model with 40066706 downloads.",
+    "published_at": "2026-12-10T08:44:07.484190+00:00",
+    "summary": "Trending model with 39650205 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 40066706,
+    "importance_score": 39650205,
     "theme_tags": [
       "models",
       "open-source",
