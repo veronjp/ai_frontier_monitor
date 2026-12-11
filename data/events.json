@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-10T08:44:06.664261+00:00",
+    "published_at": "2026-12-11T10:00:02.460912+00:00",
     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "signal_type": "developer_velocity",
-    "importance_score": 495116,
+    "importance_score": 496177,
     "theme_tags": [
       "open-source",
       "ai",
@@ -20,10 +20,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-10T08:44:06.664292+00:00",
+    "published_at": "2026-12-11T10:00:02.460949+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 395947,
+    "importance_score": 396001,
     "theme_tags": [
       "open-source",
       "ai",
@@ -36,10 +36,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-10T08:44:06.664308+00:00",
+    "published_at": "2026-12-11T10:00:02.460967+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 335698,
+    "importance_score": 336184,
     "theme_tags": [
       "open-source",
       "ai",
@@ -54,10 +54,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-10T08:44:06.664322+00:00",
+    "published_at": "2026-12-11T10:00:02.460980+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 269798,
+    "importance_score": 270524,
     "theme_tags": [
       "open-source",
       "ai",
@@ -72,10 +72,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-10T08:44:06.664331+00:00",
+    "published_at": "2026-12-11T10:00:02.460988+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 218796,
+    "importance_score": 219221,
     "theme_tags": [
       "open-source",
       "ai",
@@ -84,6 +84,70 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "published_at": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -102,82 +166,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
-    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": [
-      "agents"
-    ]
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
-    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": [
-      "open-source"
-    ]
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-10T08:44:07.484145+00:00",
-    "summary": "Trending model with 150478232 downloads.",
+    "published_at": "2026-12-11T10:00:03.090804+00:00",
+    "summary": "Trending model with 150274387 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 150478232,
+    "importance_score": 150274387,
     "theme_tags": [
       "models",
       "open-source",
@@ -190,10 +186,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-10T08:44:07.484163+00:00",
-    "summary": "Trending model with 106869788 downloads.",
+    "published_at": "2026-12-11T10:00:03.090828+00:00",
+    "summary": "Trending model with 111983847 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 106869788,
+    "importance_score": 111983847,
     "theme_tags": [
       "models",
       "open-source",
@@ -206,10 +202,10 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-10T08:44:07.484172+00:00",
-    "summary": "Trending model with 104331280 downloads.",
+    "published_at": "2026-12-11T10:00:03.090838+00:00",
+    "summary": "Trending model with 104150661 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 104331280,
+    "importance_score": 104150661,
     "theme_tags": [
       "models",
       "open-source",
@@ -222,10 +218,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-10T08:44:07.484180+00:00",
-    "summary": "Trending model with 50318700 downloads.",
+    "published_at": "2026-12-11T10:00:03.090846+00:00",
+    "summary": "Trending model with 50267865 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 50318700,
+    "importance_score": 50267865,
     "theme_tags": [
       "models",
       "open-source",
@@ -240,10 +236,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-10T08:44:07.484190+00:00",
-    "summary": "Trending model with 39650205 downloads.",
+    "published_at": "2026-12-11T10:00:03.090856+00:00",
+    "summary": "Trending model with 39547341 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 39650205,
+    "importance_score": 39547341,
     "theme_tags": [
       "models",
       "open-source",
