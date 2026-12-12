@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-11T10:00:02.460912+00:00",
+    "published_at": "2026-12-12T10:26:33.844122+00:00",
     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "signal_type": "developer_velocity",
-    "importance_score": 496177,
+    "importance_score": 496989,
     "theme_tags": [
       "open-source",
       "ai",
@@ -20,10 +20,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-11T10:00:02.460949+00:00",
+    "published_at": "2026-12-12T10:26:33.844161+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 396001,
+    "importance_score": 396035,
     "theme_tags": [
       "open-source",
       "ai",
@@ -36,10 +36,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-11T10:00:02.460967+00:00",
+    "published_at": "2026-12-12T10:26:33.844178+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 336184,
+    "importance_score": 336619,
     "theme_tags": [
       "open-source",
       "ai",
@@ -54,10 +54,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-11T10:00:02.460980+00:00",
+    "published_at": "2026-12-12T10:26:33.844190+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 270524,
+    "importance_score": 270814,
     "theme_tags": [
       "open-source",
       "ai",
@@ -72,10 +72,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-11T10:00:02.460988+00:00",
+    "published_at": "2026-12-12T10:26:33.844198+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 219221,
+    "importance_score": 219593,
     "theme_tags": [
       "open-source",
       "ai",
@@ -84,6 +84,38 @@
     "narratives": [
       "agents"
     ]
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published_at": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "OpenAI",
+    "category": "core_tech",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "signal_type": "model_capability",
+    "importance_score": 8,
+    "theme_tags": [
+      "models",
+      "research",
+      "capability"
+    ],
+    "narratives": []
   },
   {
     "source": "OpenAI",
@@ -134,46 +166,14 @@
     "narratives": []
   },
   {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "Reconstructing molecular structures with AI",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
-    "source": "OpenAI",
-    "category": "core_tech",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
-    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "signal_type": "model_capability",
-    "importance_score": 8,
-    "theme_tags": [
-      "models",
-      "research",
-      "capability"
-    ],
-    "narratives": []
-  },
-  {
     "source": "HuggingFace",
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-11T10:00:03.090804+00:00",
-    "summary": "Trending model with 150274387 downloads.",
+    "published_at": "2026-12-12T10:26:34.590979+00:00",
+    "summary": "Trending model with 149603451 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 150274387,
+    "importance_score": 149603451,
     "theme_tags": [
       "models",
       "open-source",
@@ -186,10 +186,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-11T10:00:03.090828+00:00",
-    "summary": "Trending model with 111983847 downloads.",
+    "published_at": "2026-12-12T10:26:34.591011+00:00",
+    "summary": "Trending model with 114649328 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 111983847,
+    "importance_score": 114649328,
     "theme_tags": [
       "models",
       "open-source",
@@ -202,10 +202,10 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-11T10:00:03.090838+00:00",
-    "summary": "Trending model with 104150661 downloads.",
+    "published_at": "2026-12-12T10:26:34.591020+00:00",
+    "summary": "Trending model with 104558477 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 104150661,
+    "importance_score": 104558477,
     "theme_tags": [
       "models",
       "open-source",
@@ -218,10 +218,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-11T10:00:03.090846+00:00",
-    "summary": "Trending model with 50267865 downloads.",
+    "published_at": "2026-12-12T10:26:34.591028+00:00",
+    "summary": "Trending model with 50088488 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 50267865,
+    "importance_score": 50088488,
     "theme_tags": [
       "models",
       "open-source",
@@ -236,10 +236,10 @@
     "category": "model_ecosystem",
     "title": "BAAI/bge-small-en-v1.5",
     "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-    "published_at": "2026-12-11T10:00:03.090856+00:00",
-    "summary": "Trending model with 39547341 downloads.",
+    "published_at": "2026-12-12T10:26:34.591038+00:00",
+    "summary": "Trending model with 39409442 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 39547341,
+    "importance_score": 39409442,
     "theme_tags": [
       "models",
       "open-source",
