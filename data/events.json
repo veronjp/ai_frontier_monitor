@@ -4,10 +4,10 @@
     "category": "developer_ecosystem",
     "title": "rea",
     "url": "https://github.com/morluto/rea",
-    "published_at": "2026-12-26T23:26:42.513898+00:00",
+    "published_at": "2026-12-27T23:32:42.472552+00:00",
     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "signal_type": "developer_velocity",
-    "importance_score": 511713,
+    "importance_score": 512699,
     "theme_tags": [
       "open-source",
       "ai",
@@ -20,10 +20,10 @@
     "category": "developer_ecosystem",
     "title": "openclaw",
     "url": "https://github.com/openclaw/openclaw",
-    "published_at": "2026-12-26T23:26:42.513931+00:00",
+    "published_at": "2026-12-27T23:32:42.472586+00:00",
     "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "signal_type": "developer_velocity",
-    "importance_score": 396873,
+    "importance_score": 396927,
     "theme_tags": [
       "open-source",
       "ai",
@@ -36,10 +36,10 @@
     "category": "developer_ecosystem",
     "title": "superpowers",
     "url": "https://github.com/obra/superpowers",
-    "published_at": "2026-12-26T23:26:42.513946+00:00",
+    "published_at": "2026-12-27T23:32:42.472599+00:00",
     "summary": "An agentic skills framework & software development methodology that works.",
     "signal_type": "developer_velocity",
-    "importance_score": 344118,
+    "importance_score": 344547,
     "theme_tags": [
       "open-source",
       "ai",
@@ -54,10 +54,10 @@
     "category": "developer_ecosystem",
     "title": "hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "published_at": "2026-12-26T23:26:42.513954+00:00",
+    "published_at": "2026-12-27T23:32:42.472606+00:00",
     "summary": "The agent that grows with you",
     "signal_type": "developer_velocity",
-    "importance_score": 276452,
+    "importance_score": 276686,
     "theme_tags": [
       "open-source",
       "ai",
@@ -72,10 +72,10 @@
     "category": "developer_ecosystem",
     "title": "firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "published_at": "2026-12-26T23:26:42.513960+00:00",
+    "published_at": "2026-12-27T23:32:42.472612+00:00",
     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "signal_type": "developer_velocity",
-    "importance_score": 224316,
+    "importance_score": 224612,
     "theme_tags": [
       "open-source",
       "ai",
@@ -176,10 +176,10 @@
     "category": "model_ecosystem",
     "title": "sentence-transformers/all-MiniLM-L6-v2",
     "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-    "published_at": "2026-12-26T23:26:43.218122+00:00",
-    "summary": "Trending model with 135492131 downloads.",
+    "published_at": "2026-12-27T23:32:43.096300+00:00",
+    "summary": "Trending model with 133958250 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 135492131,
+    "importance_score": 133958250,
     "theme_tags": [
       "models",
       "open-source",
@@ -192,10 +192,10 @@
     "category": "model_ecosystem",
     "title": "autogluon/chronos-2",
     "url": "https://huggingface.co/autogluon/chronos-2",
-    "published_at": "2026-12-26T23:26:43.218144+00:00",
-    "summary": "Trending model with 128288892 downloads.",
+    "published_at": "2026-12-27T23:32:43.096345+00:00",
+    "summary": "Trending model with 127700694 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 128288892,
+    "importance_score": 127700694,
     "theme_tags": [
       "models",
       "open-source",
@@ -208,10 +208,26 @@
     "category": "model_ecosystem",
     "title": "argmaxinc/whisperkit-coreml",
     "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-    "published_at": "2026-12-26T23:26:43.218152+00:00",
-    "summary": "Trending model with 103499728 downloads.",
+    "published_at": "2026-12-27T23:32:43.096352+00:00",
+    "summary": "Trending model with 103709719 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 103499728,
+    "importance_score": 103709719,
+    "theme_tags": [
+      "models",
+      "open-source",
+      "ml"
+    ],
+    "narratives": []
+  },
+  {
+    "source": "HuggingFace",
+    "category": "model_ecosystem",
+    "title": "unsloth/Qwen4-35B-A3B-GGUF",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "published_at": "2026-12-27T23:32:43.096358+00:00",
+    "summary": "Trending model with 46486217 downloads.",
+    "signal_type": "model_capability",
+    "importance_score": 46486217,
     "theme_tags": [
       "models",
       "open-source",
@@ -224,10 +240,10 @@
     "category": "model_ecosystem",
     "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-    "published_at": "2026-12-26T23:26:43.218159+00:00",
-    "summary": "Trending model with 46097243 downloads.",
+    "published_at": "2026-12-27T23:32:43.096364+00:00",
+    "summary": "Trending model with 45655237 downloads.",
     "signal_type": "model_capability",
-    "importance_score": 46097243,
+    "importance_score": 45655237,
     "theme_tags": [
       "models",
       "open-source",
@@ -236,21 +252,5 @@
     "narratives": [
       "open-source"
     ]
-  },
-  {
-    "source": "HuggingFace",
-    "category": "model_ecosystem",
-    "title": "unsloth/Qwen4-35B-A3B-GGUF",
-    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "published_at": "2026-12-26T23:26:43.218167+00:00",
-    "summary": "Trending model with 45416287 downloads.",
-    "signal_type": "model_capability",
-    "importance_score": 45416287,
-    "theme_tags": [
-      "models",
-      "open-source",
-      "ml"
-    ],
-    "narratives": []
   }
 ]
